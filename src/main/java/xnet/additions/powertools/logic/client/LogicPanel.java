@@ -416,8 +416,9 @@ public final class LogicPanel {
                     drawStyledBoxNormal(window, x, y, x + bounds.width - 1, y + bounds.height - 1, argb);
                 }
                 if (active) {
-                    int cx = x + bounds.width / 2;
-                    int cy = y + bounds.height / 2;
+                    // Center on the painted frame, which ends one pixel inside the widget bounds.
+                    int cx = x + (bounds.width - 2) / 2;
+                    int cy = y + (bounds.height - 2) / 2;
                     Gui.drawRect(cx - 1, cy - 1, cx + 2, cy + 2, 0xff000000);
                     Gui.drawRect(cx, cy, cx + 1, cy + 1, 0xffffffff);
                 }

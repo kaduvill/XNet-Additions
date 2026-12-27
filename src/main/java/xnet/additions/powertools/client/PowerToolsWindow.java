@@ -257,7 +257,7 @@ public final class PowerToolsWindow {
                 .setPressed(tab == TAB_PROBE).setTooltips("Side Prober")
                 .setLayoutHint(new PositionalLayout.PositionalHint(probeX, 2, tabWidth, 14))
                 .addButtonEvent(parent -> selectTab(TAB_PROBE)));
-        root.addChild(new Button(mc, gui).setText("x").setTooltips("Close Power Tools")
+        root.addChild(new Button(mc, gui).setText("x").setTextOffset(0, -1).setTooltips("Close Power Tools")
                 .setLayoutHint(new PositionalLayout.PositionalHint(closeX, 2, 16, 14))
                 .addButtonEvent(parent -> toggle()));
 

@@ -177,7 +177,9 @@ public abstract class GuiControllerLogicSignalMixin implements LogicSignalStatus
                 public void draw(int ox, int oy) {
                     super.draw(ox, oy);
                     Rectangle bounds = getBounds();
-                    Gui.drawRect(ox + bounds.x + 1, oy + bounds.y + 1, ox + bounds.x + bounds.width - 1, oy + bounds.y + bounds.height - 1, argb);
+                    int x = ox + bounds.x;
+                    int y = oy + bounds.y;
+                    Gui.drawRect(x + 1, y + 1, x + bounds.width - 2, y + bounds.height - 2, argb);
                 }
             }.setText("").setTooltips(xnetadditions$formatColorName(color), "Click: inspect signal");
             swatch.setLayoutHint(new PositionalLayout.PositionalHint(x + shown * 11, 4, 9, 9));
