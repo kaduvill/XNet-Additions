@@ -1,3 +1,6 @@
+0.3.7
+- a
+
 0.3.6
 - Reduced redundant Diagnostics snapshot requests and prevented stale replies from overwriting newer profiler state
 - Fixed JEI drag overlay extending beyond connector name field
