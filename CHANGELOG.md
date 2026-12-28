@@ -1,5 +1,5 @@
 0.3.7
-- Adjust [x] button and logic color active button in powertools panel
+- Adjust [x] button and logic-color active buttons in powertools panel
 
 0.3.6
 - Reduced redundant Diagnostics snapshot requests and prevented stale replies from overwriting newer profiler state
